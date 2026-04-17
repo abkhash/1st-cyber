@@ -1,0 +1,30 @@
+1. Basic Scan
+nmap 192.168.1.1
+
+2. Ping Scan (Host Discovery)
+nmap -sn 192.168.1.0/24
+
+3. Specific Port Scan
+nmap -p 80 192.168.1.1
+nmap -p 80,443 192.168.1.1
+
+4. All Ports Scan
+nmap -p- 192.168.1.1
+
+5. SYN Scan (Stealth)
+nmap -sS 192.168.1.1
+
+6. UDP Scan
+nmap -sU 192.168.1.1
+
+7. Service Version Detection
+nmap -sV 192.168.1.1
+
+8. OS Detection
+nmap -O 192.168.1.1
+
+9. Aggressive Scan
+nmap -A 192.168.1.1
+
+10. Save Output
+nmap -oN result.txt 192.168.1.1
